@@ -73,6 +73,25 @@ An internet connection is required to play the embedded YouTube video.
 
 The fan survey uses client-side validation. It does not send, collect on a server, or permanently store visitors' personal information.
 
+## Testing
+
+The website was tested using the W3C HTML Validator,
+W3C CSS Validator, WAVE Accessibility Evaluation Tool,
+Chrome Developer Tools, and WebAIM Contrast Checker.
+
+All five HTML pages and the CSS stylesheet passed
+validation with zero errors. WAVE reported zero
+accessibility errors, with two multimedia alerts.
+
+The website was successfully tested at screen widths
+of 375px, 768px, and 1280px. All tested color
+combinations exceeded the required contrast ratio
+of 4.5:1.
+
+Keyboard navigation, form validation, multimedia
+playback, and local browser console testing were
+also completed successfully.
+
 ## Media Credits
 
 One Piece was created by Eiichiro Oda. This website is an unofficial fan project created for educational purposes.
@@ -83,6 +102,14 @@ Ocean adventure video:
 https://youtu.be/mNs_SZLj8pE
 
 Ocean sound effects: Pixabay.
+
+## Project Links
+
+Live Website:
+https://csis1570finalproject.vercel.app/
+
+GitHub Repository:
+https://github.com/zachyy2306/CSIS1570-Final-Project
 
 ## Author
 
