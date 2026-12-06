@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Share your One Piece favorites using the fan survey.">
+    <title>Fan Survey | One Piece</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header"><div class="header-inner">
+        <h1>One Piece Fan Survey</h1>
+        <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="luffy.html">Luffy</a><a href="zoro.html">Zoro</a><a href="nami.html">Nami</a><a href="contact.html" aria-current="page">Fan Survey</a></nav>
+    </div></header>
+    <main id="main-content">
+        <section aria-labelledby="survey-heading"><h2 id="survey-heading">Tell Us About Your Favorites</h2>
+            <p>Use this survey to share which characters you enjoy. All fields marked required must be completed.</p>
+            <form id="fan-survey" class="survey-form">
+                <div class="form-field"><label for="name">Name <span>(required)</span></label><input type="text" id="name" name="name" autocomplete="name" required maxlength="60"></div>
+                <div class="form-field"><label for="email">Email address <span>(required)</span></label><input type="email" id="email" name="email" autocomplete="email" required></div>
+                <div class="form-field"><label for="username">Fan username</label><input type="text" id="username" name="username" pattern="[A-Za-z0-9]{4,12}" title="Use 4 to 12 letters or numbers." minlength="4" maxlength="12"><small>Optional. Use 4 to 12 letters or numbers.</small></div>
+                <div class="form-field"><label for="age">Age</label><input type="number" id="age" name="age" min="1" max="120"></div>
+                <div class="form-field"><label for="character">Favorite character <span>(required)</span></label><select id="character" name="character" required><option value="" selected disabled>Choose a character</option><option value="Luffy">Luffy</option><option value="Zoro">Zoro</option><option value="Nami">Nami</option><option value="Other">Other</option></select></div>
+                <div class="form-field" id="other-character-field" hidden>
+    <label for="other-character">Enter your favorite character</label>
+    <input type="text" id="other-character" name="other-character"
+           placeholder="Character name">
+</div>
+                <fieldset><legend>Which group would you choose?</legend>
+                    <div class="choice-row"><input type="radio" id="pirate" name="group" value="Pirates"><label for="pirate">Pirates</label><input type="radio" id="marine" name="group" value="Marines"><label for="marine">Marines</label><input type="radio" id="other-group" name="group" value="Other"><label for="other-group">Other</label></div>
+                </fieldset>
+                <div class="checkbox-field"><input type="checkbox" id="updates" name="updates" value="yes"><label for="updates">I would like to receive updates about this student project.</label></div>
+                <div class="form-field"><label for="comments">Comments</label><textarea id="comments" name="comments" rows="5" maxlength="1000"></textarea></div>
+                <div class="button-row"><button type="submit">Submit Survey</button><button type="reset" class="secondary-button">Reset</button></div>
+                <p id="form-feedback" class="feedback" aria-live="polite"></p>
+            </form>
+            <p class="small-note">Privacy note: This is a front-end demonstration. The form checks entries in your browser but does not send, save, or store personal information.</p>
+        </section>
+    </main>
+    <footer class="site-footer"><p>Created by Sachin Poudel | Student fan project</p><p><a href="index.html">Return to the home page</a></p></footer>
+</body>
+</html>

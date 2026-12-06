@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A fan-made introduction to One Piece and three members of the Straw Hat Pirates.">
+    <title>One Piece Anime | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+        <div class="header-inner">
+            <h1>One Piece Anime</h1>
+            <nav aria-label="Main navigation">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="luffy.html">Luffy</a>
+                <a href="zoro.html">Zoro</a>
+                <a href="nami.html">Nami</a>
+                <a href="contact.html">Fan Survey</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section aria-labelledby="about-heading" class="intro-section">
+            <h2 id="about-heading">About One Piece</h2>
+            <p><em>One Piece</em> is an adventure anime about pirates, friendship, and the search for a legendary treasure. The story follows Monkey D. Luffy and the crew he brings together during his journey across the seas.</p>
+            <p>This fan-made website introduces the first three members of the Straw Hat Pirates and gives visitors a simple way to learn about their roles and personalities.</p>
+            <img class="decorative-wave" src="images/op-ocean.jpg" alt="" width="900" height="90">
+        </section>
+
+        <section aria-labelledby="characters-heading">
+            <h2 id="characters-heading">Meet the Main Characters</h2>
+            <div class="card-grid">
+                <article class="character-card">
+                    <img src="images/luffy.jpg" alt="Monkey D. Luffy wearing his familiar straw hat">
+                    <div class="card-content">
+                        <h3>Monkey D. Luffy</h3>
+                        <p>Luffy is the captain of the Straw Hat Pirates. He is determined to become the Pirate King and values his friends.</p>
+                        <a class="text-link" href="luffy.html">Learn about Luffy</a>
+                    </div>
+                </article>
+                <article class="character-card">
+                    <img src="images/zoro.jpg" alt="Roronoa Zoro, the Straw Hat Pirates' swordsman">
+                    <div class="card-content">
+                        <h3>Roronoa Zoro</h3>
+                        <p>Zoro is the crew's swordsman. His personal goal is to become the world's greatest swordsman.</p>
+                        <a class="text-link" href="zoro.html">Learn about Zoro</a>
+                    </div>
+                </article>
+                <article class="character-card">
+                    <img src="images/nami.jpg" alt="Nami, the navigator of the Straw Hat Pirates">
+                    <div class="card-content">
+                        <h3>Nami</h3>
+                        <p>Nami is the crew's navigator. She uses her knowledge of maps and weather to guide the ship.</p>
+                        <a class="text-link" href="nami.html">Learn about Nami</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="one-piece-quiz" class="content-panel" aria-labelledby="quiz-heading">
+            <h2 id="quiz-heading">One Piece Quiz</h2>
+            <p>Answer these three questions to test what you know about the Straw Hat Pirates.</p>
+            <p id="quiz-question" class="quiz-question">Loading question...</p>
+            <label for="quiz-answer">Your answer</label>
+            <input type="text" id="quiz-answer" autocomplete="off" aria-describedby="quiz-feedback">
+            <div class="button-row">
+                <button type="button" id="quiz-check">Check Answer</button>
+                <button type="button" id="quiz-next" class="secondary-button">Next Question</button>
+            </div>
+            <p id="quiz-feedback" class="feedback" aria-live="polite"></p>
+            <p id="quiz-score" class="score" aria-live="polite">Score: 0 / 0</p>
+        </section>
+
+        <section aria-labelledby="video-heading" class="content-panel">
+            <h2 id="video-heading">A Short Ocean Animation</h2>
+            <p>This original animation was made for the website to represent the sea and adventure theme of the series.</p>
+            <section class="content-panel">
+    <h2>Adventure Across the Ocean</h2>
+    <p>Watch the Thousand Sunny sailing across the sea.</p>
+
+    <iframe class="ocean-video"
+    src="https://www.youtube-nocookie.com/embed/mNs_SZLj8pE"
+    title="One Piece Ocean Animation"
+    allowfullscreen>
+</iframe>
+
+    <p class="small-note">Video source: YouTube.</p>
+</section>
+        </section>
+
+<section class="content-panel">
+    <h2>Sounds of the Grand Line</h2>
+    <p>Enjoy the sounds of the ocean as you explore the world of One Piece.</p>
+
+    <audio controls preload="metadata">
+        <source src="media/ocean-sounds.mp3" type="audio/mpeg">
+        Your browser does not support audio playback.
+    </audio>
+</section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>Created by Sachin Poudel | Student fan project</p>
+        <p><a href="contact.html">Share your thoughts in the fan survey</a></p>
+    </footer>
+</body>
+</html>
